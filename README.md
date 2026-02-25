@@ -75,3 +75,6 @@ TL-B (Type Language - Binary) serves to describe the type system, constructors, 
 
 ### More documentation
 1. [Chainstack Docs](https://docs.chainstack.com/docs/getting-started-with-ton-deploy-a-smart-contract) — guides on how to deploy smart contracts and how to work with the Jettons and the NFT.
+
+### Security & Auditing Tools
+1. [TonAudit AI](https://ton-audit-ai-production.up.railway.app) — AI-powered smart contract security auditor for FunC and Tact contracts. Supports single and batch analysis, detects access control issues, reentrancy, integer overflow, and more. Open source: [ripgtxgt/ton-audit-ai](https://github.com/ripgtxgt/ton-audit-ai)
